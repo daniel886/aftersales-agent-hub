@@ -1,0 +1,1654 @@
+2026-05-29 18:10:02.938 | INFO     | config.logger:setup_logger:29 - Logger initialized | level=INFO | file=logs/app.log
+2026-05-29 18:10:06.234 | WARNING  | memory.long_term:__init__:34 - sentence-transformers unavailable (ValueError), falling back to default embeddings
+2026-05-29 18:10:34.307 | INFO     | config.logger:setup_logger:29 - Logger initialized | level=INFO | file=logs/app.log
+2026-05-29 18:10:35.027 | WARNING  | memory.long_term:__init__:34 - sentence-transformers unavailable (ValueError), falling back to default embeddings
+2026-05-29 18:10:35.053 | INFO     | database.db:init_db:44 - SQLite DB initialised at sqlite+aiosqlite:///./data/hub.db
+2026-05-29 18:10:36.208 | INFO     | workflows.graph:router_node:33 - Router chose: ['general']
+2026-05-29 18:10:36.435 | ERROR    | workflows.graph:aggregate_node:96 - General-chat LLM call failed
+Traceback (most recent call last):
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/bin/pytest", line 8, in <module>
+    sys.exit(console_main())
+    │   │    └ <function console_main at 0x105d67790>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/config/__init__.py", line 201, in console_main
+    code = main()
+           └ <function main at 0x105d67700>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/config/__init__.py", line 175, in main
+    ret: ExitCode | int = config.hook.pytest_cmdline_main(config=config)
+         │                │      │    │                          └ <_pytest.config.Config object at 0x105689610>
+         │                │      │    └ <HookCaller 'pytest_cmdline_main'>
+         │                │      └ <_pytest.config.compat.PathAwareHookProxy object at 0x1062e0b80>
+         │                └ <_pytest.config.Config object at 0x105689610>
+         └ <enum 'ExitCode'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ True
+           │    │         │    │     │    │                  └ {'config': <_pytest.config.Config object at 0x105689610>}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_cmdline_main'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_cmdline_main'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_cmdline_main'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ True
+           │    │               │          │        └ {'config': <_pytest.config.Config object at 0x105689610>}
+           │    │               │          └ [<HookImpl plugin_name='main', plugin=<module '_pytest.main' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/output...
+           │    │               └ 'pytest_cmdline_main'
+           │    └ <function _multicall at 0x10592d430>
+           └ <_pytest.config.PytestPluginManager object at 0x1061eb160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<_pytest.config.Config object at 0x105689610>]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='main', plugin=<module '_pytest.main' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/main.py", line 336, in pytest_cmdline_main
+    return wrap_session(config, _main)
+           │            │       └ <function _main at 0x105fa5940>
+           │            └ <_pytest.config.Config object at 0x105689610>
+           └ <function wrap_session at 0x105fa5820>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/main.py", line 289, in wrap_session
+    session.exitstatus = doit(config, session) or 0
+    │       │            │    │       └ <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>
+    │       │            │    └ <_pytest.config.Config object at 0x105689610>
+    │       │            └ <function _main at 0x105fa5940>
+    │       └ <ExitCode.OK: 0>
+    └ <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/main.py", line 343, in _main
+    config.hook.pytest_runtestloop(session=session)
+    │      │    │                          └ <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>
+    │      │    └ <HookCaller 'pytest_runtestloop'>
+    │      └ <_pytest.config.compat.PathAwareHookProxy object at 0x1062e0b80>
+    └ <_pytest.config.Config object at 0x105689610>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ True
+           │    │         │    │     │    │                  └ {'session': <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_runtestloop'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_runtestloop'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_runtestloop'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ True
+           │    │               │          │        └ {'session': <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>}
+           │    │               │          └ [<HookImpl plugin_name='main', plugin=<module '_pytest.main' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/output...
+           │    │               └ 'pytest_runtestloop'
+           │    └ <function _multicall at 0x10592d430>
+           └ <_pytest.config.PytestPluginManager object at 0x1061eb160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='main', plugin=<module '_pytest.main' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/main.py", line 367, in pytest_runtestloop
+    item.config.hook.pytest_runtest_protocol(item=item, nextitem=nextitem)
+    │    │                                        │              └ <Coroutine test_memory_reset>
+    │    │                                        └ <Coroutine test_chat_ok>
+    │    └ <member 'config' of 'Node' objects>
+    └ <Coroutine test_chat_ok>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ True
+           │    │         │    │     │    │                  └ {'item': <Coroutine test_chat_ok>, 'nextitem': <Coroutine test_memory_reset>}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_runtest_protocol'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_runtest_protocol'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_runtest_protocol'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ True
+           │    │               │          │        └ {'item': <Coroutine test_chat_ok>, 'nextitem': <Coroutine test_memory_reset>}
+           │    │               │          └ [<HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/ou...
+           │    │               └ 'pytest_runtest_protocol'
+           │    └ <function _multicall at 0x10592d430>
+           └ <_pytest.config.PytestPluginManager object at 0x1061eb160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<Coroutine test_chat_ok>, <Coroutine test_memory_reset>]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/out...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 117, in pytest_runtest_protocol
+    runtestprotocol(item, nextitem=nextitem)
+    │               │              └ <Coroutine test_memory_reset>
+    │               └ <Coroutine test_chat_ok>
+    └ <function runtestprotocol at 0x105fa2b80>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 136, in runtestprotocol
+    reports.append(call_and_report(item, "call", log))
+    │       │      │               │             └ True
+    │       │      │               └ <Coroutine test_chat_ok>
+    │       │      └ <function call_and_report at 0x105fa2f70>
+    │       └ <method 'append' of 'list' objects>
+    └ [<TestReport 'tests/test_api.py::test_chat_ok' when='setup' outcome='passed'>]
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 245, in call_and_report
+    call = CallInfo.from_call(
+           │        └ <classmethod object at 0x105e021f0>
+           └ <class '_pytest.runner.CallInfo'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 344, in from_call
+    result: TResult | None = func()
+            │                └ <function call_and_report.<locals>.<lambda> at 0x10e908550>
+            └ +TResult
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 246, in <lambda>
+    lambda: runtest_hook(item=item, **kwds), when=when, reraise=reraise
+            │                 │       └ {}
+            │                 └ <Coroutine test_chat_ok>
+            └ <HookCaller 'pytest_runtest_call'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ False
+           │    │         │    │     │    │                  └ {'item': <Coroutine test_chat_ok>}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_runtest_call'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_runtest_call'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_runtest_call'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ False
+           │    │               │          │        └ {'item': <Coroutine test_chat_ok>}
+           │    │               │          └ [<HookImpl plugin_name='threadexception', plugin=<module '_pytest.threadexception' from '/Users/daniel/.qoderwork/workspace/m...
+           │    │               └ 'pytest_runtest_call'
+           │    └ <function _multicall at 0x10592d430>
+           └ <_pytest.config.PytestPluginManager object at 0x1061eb160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<Coroutine test_chat_ok>]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/out...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 178, in pytest_runtest_call
+    item.runtest()
+    │    └ <function PytestAsyncioFunction.runtest at 0x106774700>
+    └ <Coroutine test_chat_ok>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pytest_asyncio/plugin.py", line 474, in runtest
+    super().runtest()
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/python.py", line 1671, in runtest
+    self.ihook.pytest_pyfunc_call(pyfuncitem=self)
+    │    │                                   └ <Coroutine test_chat_ok>
+    │    └ <property object at 0x105da30e0>
+    └ <Coroutine test_chat_ok>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ True
+           │    │         │    │     │    │                  └ {'pyfuncitem': <Coroutine test_chat_ok>}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_pyfunc_call'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_pyfunc_call'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_pyfunc_call'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ True
+           │    │               │          │        └ {'pyfuncitem': <Coroutine test_chat_ok>}
+           │    │               │          └ [<HookImpl plugin_name='python', plugin=<module '_pytest.python' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/ou...
+           │    │               └ 'pytest_pyfunc_call'
+           │    └ <function _multicall at 0x10592d430>
+           └ <_pytest.config.PytestPluginManager object at 0x1061eb160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<Coroutine test_chat_ok>]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='python', plugin=<module '_pytest.python' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/out...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/python.py", line 157, in pytest_pyfunc_call
+    result = testfunction(**testargs)
+             │              └ {'app': <fastapi.applications.FastAPI object at 0x10e973370>}
+             └ <function test_chat_ok at 0x107caa8b0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pytest_asyncio/plugin.py", line 721, in inner
+    runner.run(coro, context=context)
+    │      │   │             └ <Context object at 0x10e9098c0>
+    │      │   └ <coroutine object test_chat_ok at 0x10e8d16c0>
+    │      └ <function Runner.run at 0x10676c8b0>
+    └ <backports.asyncio.runner.runner.Runner object at 0x10e950190>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/backports/asyncio/runner/runner.py", line 175, in run
+    return self._loop.run_until_complete(task)  # type: ignore[union-attr, no-any-return]
+           │    │     │                  └ <Task pending name='Task-3' coro=<test_chat_ok() running at /Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/after...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x106680820>
+           │    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+           └ <backports.asyncio.runner.runner.Runner object at 0x10e950190>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py", line 629, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x106680790>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py", line 596, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x106683310>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py", line 1890, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x106620f70>
+    └ <Handle Task.__wakeup(<Future finished result=None>)>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle Task.__wakeup(<Future finished result=None>)>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle Task.__wakeup(<Future finished result=None>)>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle Task.__wakeup(<Future finished result=None>)>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/tasks.py", line 339, in __wakeup
+    self.__step()
+    └ <Task pending name='Task-3' coro=<test_chat_ok() running at /Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/after...
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/tasks.py", line 256, in __step
+    result = coro.send(None)
+             │    └ <method 'send' of 'coroutine' objects>
+             └ <coroutine object test_chat_ok at 0x10e8d16c0>
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/tests/test_api.py", line 38, in test_chat_ok
+    resp = await ac.post("/api/v1/chat", json={"user_key": "web:test", "message": "hello"})
+                 │  └ <function AsyncClient.post at 0x106a19c10>
+                 └ <httpx.AsyncClient object at 0x10957dc10>
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/httpx/_client.py", line 1859, in post
+    return await self.request(
+                 │    └ <function AsyncClient.request at 0x106a19670>
+                 └ <httpx.AsyncClient object at 0x10957dc10>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/httpx/_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+                 │    │    │             │                      └ <httpx._client.UseClientDefault object at 0x10681f730>
+                 │    │    │             └ <httpx._client.UseClientDefault object at 0x10681f730>
+                 │    │    └ <Request('POST', 'http://test/api/v1/chat')>
+                 │    └ <function AsyncClient.send at 0x106a19820>
+                 └ <httpx.AsyncClient object at 0x10957dc10>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/httpx/_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+                     │    └ <function AsyncClient._send_handling_auth at 0x106a198b0>
+                     └ <httpx.AsyncClient object at 0x10957dc10>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/httpx/_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+                     │    └ <function AsyncClient._send_handling_redirects at 0x106a19940>
+                     └ <httpx.AsyncClient object at 0x10957dc10>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/httpx/_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+                     │    │                    └ <Request('POST', 'http://test/api/v1/chat')>
+                     │    └ <function AsyncClient._send_single_request at 0x106a199d0>
+                     └ <httpx.AsyncClient object at 0x10957dc10>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/httpx/_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+                     │         │                    └ <Request('POST', 'http://test/api/v1/chat')>
+                     │         └ <function ASGITransport.handle_async_request at 0x106a06040>
+                     └ <httpx.ASGITransport object at 0x109cc3490>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/httpx/_transports/asgi.py", line 170, in handle_async_request
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function ASGITransport.handle_async_request.<locals>.send at 0x10e927dc0>
+          │    │   │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10e927e50>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          │    └ <fastapi.applications.FastAPI object at 0x10e973370>
+          └ <httpx.ASGITransport object at 0x109cc3490>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/fastapi/applications.py", line 1138, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <function ASGITransport.handle_async_request.<locals>.send at 0x10e927dc0>
+                           │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10e927e50>
+                           └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/starlette/applications.py", line 113, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <function ASGITransport.handle_async_request.<locals>.send at 0x10e927dc0>
+          │    │                │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10e927e50>
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          │    └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x10e9ee730>
+          └ <fastapi.applications.FastAPI object at 0x10e973370>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+          │    │   │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x10e9081f0>
+          │    │   │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10e927e50>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x10e9ee700>
+          └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x10e9ee730>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+          │                            │    │    │     │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x10e9081f0>
+          │                            │    │    │     │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10e927e50>
+          │                            │    │    │     └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          │                            │    │    └ <starlette.requests.Request object at 0x10e9ee580>
+          │                            │    └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x10e9ee6a0>
+          │                            └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x10e9ee700>
+          └ <function wrap_app_handling_exceptions at 0x1094dcd30>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x10e908160>
+          │   │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10e927e50>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x10e9ee6a0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x10e908160>
+          │    │   │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10e927e50>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          │    └ <fastapi.routing.APIRouter object at 0x10e973a00>
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x10e9ee6a0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x10e908160>
+          │    │                │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10e927e50>
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          │    └ <bound method Router.app of <fastapi.routing.APIRouter object at 0x10e973a00>>
+          └ <fastapi.routing.APIRouter object at 0x10e973a00>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+          │     │      │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x10e908160>
+          │     │      │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10e927e50>
+          │     │      └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          │     └ <function Route.handle at 0x1094fb160>
+          └ APIRoute(path='/api/v1/chat', name='chat', methods=['POST'])
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x10e908160>
+          │    │   │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10e927e50>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          │    └ <function request_response.<locals>.app at 0x10e9480d0>
+          └ APIRoute(path='/api/v1/chat', name='chat', methods=['POST'])
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/fastapi/routing.py", line 121, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+          │                            │    │        │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x10e908160>
+          │                            │    │        │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10e927e50>
+          │                            │    │        └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          │                            │    └ <starlette.requests.Request object at 0x10e9ee8e0>
+          │                            └ <function request_response.<locals>.app.<locals>.app at 0x10e9083a0>
+          └ <function wrap_app_handling_exceptions at 0x1094dcd30>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x10e9080d0>
+          │   │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10e927e50>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          └ <function request_response.<locals>.app.<locals>.app at 0x10e9083a0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/fastapi/routing.py", line 107, in app
+    response = await f(request)
+                     │ └ <starlette.requests.Request object at 0x10e9ee8e0>
+                     └ <function get_request_handler.<locals>.app at 0x10e948280>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/fastapi/routing.py", line 426, in app
+    raw_response = await run_endpoint_function(
+                         └ <function run_endpoint_function at 0x1095023a0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/fastapi/routing.py", line 314, in run_endpoint_function
+    return await dependant.call(**values)
+                 │         │      └ {'req': ChatRequest(user_key='web:test', message='hello')}
+                 │         └ <function chat at 0x10e927040>
+                 └ Dependant(path_params=[], query_params=[], header_params=[], cookie_params=[], body_params=[ModelField(field_info=Body(Pydant...
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/api/routes.py", line 37, in chat
+    reply = await wf.run(user_key=req.user_key, user_input=req.message)
+                  │  │            │   │                    │   └ 'hello'
+                  │  │            │   │                    └ ChatRequest(user_key='web:test', message='hello')
+                  │  │            │   └ 'web:test'
+                  │  │            └ ChatRequest(user_key='web:test', message='hello')
+                  │  └ <function AssistantWorkflow.run at 0x10e8d29d0>
+                  └ <workflows.graph.AssistantWorkflow object at 0x10e9eed00>
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/workflows/graph.py", line 154, in run
+    result = await self._graph.ainvoke(state)
+                   │    │      │       └ {'user_key': 'web:test', 'user_input': 'hello', 'memory_hits': [], 'chosen_agents': [], 'agent_outputs': {}, 'final': ''}
+                   │    │      └ <function Pregel.ainvoke at 0x10a44b940>
+                   │    └ <langgraph.graph.state.CompiledStateGraph object at 0x10e9f5130>
+                   └ <workflows.graph.AssistantWorkflow object at 0x10e9eed00>
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/pregel/main.py", line 3171, in ainvoke
+    async for chunk in self.astream(
+              │        │    └ <function Pregel.astream at 0x10a44b820>
+              │        └ <langgraph.graph.state.CompiledStateGraph object at 0x10e9f5130>
+              └ ('values', {'user_key': 'web:test', 'user_input': 'hello', 'memory_hits': [], 'chosen_agents': ['general'], 'agent_outputs': ...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/pregel/main.py", line 2993, in astream
+    async for _ in runner.atick(
+              │    │      └ <function PregelRunner.atick at 0x10a43aa60>
+              │    └ <langgraph.pregel._runner.PregelRunner object at 0x10ea05760>
+              └ None
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/pregel/_runner.py", line 295, in atick
+    await arun_with_retry(
+          └ <function arun_with_retry at 0x10a43a0d0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/pregel/_retry.py", line 137, in arun_with_retry
+    return await task.proc.ainvoke(task.input, config)
+                 │    │    │       │    │      └ {'configurable': {'__pregel_runtime': Runtime(context=None, store=None, stream_writer=<function Pregel.astream.<locals>.strea...
+                 │    │    │       │    └ {'user_key': 'web:test', 'user_input': 'hello', 'memory_hits': [], 'chosen_agents': ['general'], 'agent_outputs': {}, 'final'...
+                 │    │    │       └ PregelExecutableTask(name='aggregate', input={'user_key': 'web:test', 'user_input': 'hello', 'memory_hits': [], 'chosen_agent...
+                 │    │    └ <function RunnableSeq.ainvoke at 0x10a315f70>
+                 │    └ <langgraph._internal._runnable.RunnableSeq object at 0x10ea05dc0>
+                 └ PregelExecutableTask(name='aggregate', input={'user_key': 'web:test', 'user_input': 'hello', 'memory_hits': [], 'chosen_agent...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/_internal/_runnable.py", line 710, in ainvoke
+    input = await step.ainvoke(input, config, **kwargs)
+                  │    │       │      │         └ {}
+                  │    │       │      └ {'configurable': {'__pregel_runtime': Runtime(context=None, store=None, stream_writer=<function Pregel.astream.<locals>.strea...
+                  │    │       └ {'user_key': 'web:test', 'user_input': 'hello', 'memory_hits': [], 'chosen_agents': ['general'], 'agent_outputs': {}, 'final'...
+                  │    └ <function RunnableCallable.ainvoke at 0x10a315af0>
+                  └ aggregate(tags=None, recurse=True, explode_args=False, func_accepts={})
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/_internal/_runnable.py", line 474, in ainvoke
+    ret = await self.afunc(*args, **kwargs)
+                │    │      │       └ {}
+                │    │      └ ({'user_key': 'web:test', 'user_input': 'hello', 'memory_hits': [], 'chosen_agents': ['general'], 'agent_outputs': {}, 'final...
+                │    └ <function aggregate_node at 0x10e8b0b80>
+                └ aggregate(tags=None, recurse=True, explode_args=False, func_accepts={})
+
+> File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/workflows/graph.py", line 93, in aggregate_node
+    resp = await llm.ainvoke(msgs)
+                 │   │       └ [SystemMessage(content='You are a friendly customer support assistant for an e-commerce company. Help users with general inqu...
+                 │   └ <function BaseChatModel.ainvoke at 0x108c1c700>
+                 └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x1192a9640>, async_client=<openai.res...
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_core/language_models/chat_models.py", line 417, in ainvoke
+    llm_result = await self.agenerate_prompt(
+                       │    └ <function BaseChatModel.agenerate_prompt at 0x108c1cdc0>
+                       └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x1192a9640>, async_client=<openai.res...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_core/language_models/chat_models.py", line 1036, in agenerate_prompt
+    return await self.agenerate(
+                 │    └ <function BaseChatModel.agenerate at 0x108c1cca0>
+                 └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x1192a9640>, async_client=<openai.res...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_core/language_models/chat_models.py", line 994, in agenerate
+    raise exceptions[0]
+          └ [AuthenticationError("Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-test-fake. You can find your AP...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_core/language_models/chat_models.py", line 1164, in _agenerate_with_cache
+    result = await self._agenerate(
+                   │    └ <function BaseChatOpenAI._agenerate at 0x108caaca0>
+                   └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x1192a9640>, async_client=<openai.res...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py", line 1456, in _agenerate
+    raise e
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py", line 1449, in _agenerate
+    raw_response = await self.async_client.with_raw_response.create(
+                         │    │            │                 └ <function AsyncCompletions.create at 0x119267670>
+                         │    │            └ <openai.resources.chat.completions.completions.AsyncCompletionsWithRawResponse object at 0x11927be20>
+                         │    └ <openai.resources.chat.completions.completions.AsyncCompletions object at 0x1192c30d0>
+                         └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x1192a9640>, async_client=<openai.res...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/openai/_legacy_response.py", line 384, in wrapped
+    return cast(LegacyAPIResponse[R], await func(*args, **kwargs))
+           │    │                 │         │     │       └ {'model': 'gpt-4o-mini', 'stream': False, 'temperature': 0.7, 'messages': [{'content': 'You are a friendly customer support a...
+           │    │                 │         │     └ ()
+           │    │                 │         └ <bound method AsyncCompletions.create of <openai.resources.chat.completions.completions.AsyncCompletions object at 0x1192c30d0>>
+           │    │                 └ ~R
+           │    └ <class 'openai._legacy_response.LegacyAPIResponse'>
+           └ <function cast at 0x1058fb5e0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/openai/resources/chat/completions/completions.py", line 2739, in create
+    return await self._post(
+                 │    └ <bound method AsyncAPIClient.post of <openai.AsyncOpenAI object at 0x1192a9730>>
+                 └ <openai.resources.chat.completions.completions.AsyncCompletions object at 0x1192c30d0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/openai/_base_client.py", line 1931, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+                 │    │       │        │            │                  └ openai.AsyncStream[openai.types.chat.chat_completion_chunk.ChatCompletionChunk]
+                 │    │       │        │            └ False
+                 │    │       │        └ FinalRequestOptions(method='post', url='/chat/completions', params={}, headers={'X-Stainless-Raw-Response': 'true'}, max_retr...
+                 │    │       └ <class 'openai.types.chat.chat_completion.ChatCompletion'>
+                 │    └ <function AsyncAPIClient.request at 0x1085ea700>
+                 └ <openai.AsyncOpenAI object at 0x1192a9730>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/openai/_base_client.py", line 1716, in request
+    raise self._make_status_error_from_response(err.response) from None
+          │    └ <function BaseClient._make_status_error_from_response at 0x1085df5e0>
+          └ <openai.AsyncOpenAI object at 0x1192a9730>
+
+openai.AuthenticationError: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-test-fake. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-05-29 18:10:36.512 | INFO     | database.db:init_db:44 - SQLite DB initialised at sqlite+aiosqlite:///./data/hub.db
+2026-05-29 18:10:36.568 | INFO     | database.db:init_db:44 - SQLite DB initialised at sqlite+aiosqlite:///./data/hub.db
+2026-05-29 18:10:36.577 | INFO     | database.db:init_db:44 - SQLite DB initialised at sqlite+aiosqlite:///./data/hub.db
+2026-05-29 18:10:36.586 | INFO     | database.db:init_db:44 - SQLite DB initialised at sqlite+aiosqlite:///./data/hub.db
+2026-05-29 18:10:36.597 | INFO     | database.db:init_db:44 - SQLite DB initialised at sqlite+aiosqlite:///./data/hub.db
+2026-05-29 18:10:36.656 | INFO     | database.db:init_db:44 - SQLite DB initialised at sqlite+aiosqlite:///./data/hub.db
+2026-05-29 18:10:37.679 | INFO     | workflows.graph:router_node:33 - Router chose: ['ticket']
+2026-05-29 18:10:38.021 | WARNING  | workflows.graph:_run_agent:56 - Agent ticket failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-test-fake. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-05-29 18:10:38.039 | INFO     | database.db:init_db:44 - SQLite DB initialised at sqlite+aiosqlite:///./data/hub.db
+2026-05-29 18:10:39.236 | INFO     | workflows.graph:router_node:33 - Router chose: ['general']
+2026-05-29 18:10:39.481 | ERROR    | workflows.graph:aggregate_node:96 - General-chat LLM call failed
+Traceback (most recent call last):
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/bin/pytest", line 8, in <module>
+    sys.exit(console_main())
+    │   │    └ <function console_main at 0x105d67790>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/config/__init__.py", line 201, in console_main
+    code = main()
+           └ <function main at 0x105d67700>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/config/__init__.py", line 175, in main
+    ret: ExitCode | int = config.hook.pytest_cmdline_main(config=config)
+         │                │      │    │                          └ <_pytest.config.Config object at 0x105689610>
+         │                │      │    └ <HookCaller 'pytest_cmdline_main'>
+         │                │      └ <_pytest.config.compat.PathAwareHookProxy object at 0x1062e0b80>
+         │                └ <_pytest.config.Config object at 0x105689610>
+         └ <enum 'ExitCode'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ True
+           │    │         │    │     │    │                  └ {'config': <_pytest.config.Config object at 0x105689610>}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_cmdline_main'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_cmdline_main'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_cmdline_main'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ True
+           │    │               │          │        └ {'config': <_pytest.config.Config object at 0x105689610>}
+           │    │               │          └ [<HookImpl plugin_name='main', plugin=<module '_pytest.main' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/output...
+           │    │               └ 'pytest_cmdline_main'
+           │    └ <function _multicall at 0x10592d430>
+           └ <_pytest.config.PytestPluginManager object at 0x1061eb160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<_pytest.config.Config object at 0x105689610>]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='main', plugin=<module '_pytest.main' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/main.py", line 336, in pytest_cmdline_main
+    return wrap_session(config, _main)
+           │            │       └ <function _main at 0x105fa5940>
+           │            └ <_pytest.config.Config object at 0x105689610>
+           └ <function wrap_session at 0x105fa5820>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/main.py", line 289, in wrap_session
+    session.exitstatus = doit(config, session) or 0
+    │       │            │    │       └ <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>
+    │       │            │    └ <_pytest.config.Config object at 0x105689610>
+    │       │            └ <function _main at 0x105fa5940>
+    │       └ <ExitCode.OK: 0>
+    └ <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/main.py", line 343, in _main
+    config.hook.pytest_runtestloop(session=session)
+    │      │    │                          └ <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>
+    │      │    └ <HookCaller 'pytest_runtestloop'>
+    │      └ <_pytest.config.compat.PathAwareHookProxy object at 0x1062e0b80>
+    └ <_pytest.config.Config object at 0x105689610>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ True
+           │    │         │    │     │    │                  └ {'session': <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_runtestloop'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_runtestloop'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_runtestloop'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ True
+           │    │               │          │        └ {'session': <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>}
+           │    │               │          └ [<HookImpl plugin_name='main', plugin=<module '_pytest.main' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/output...
+           │    │               └ 'pytest_runtestloop'
+           │    └ <function _multicall at 0x10592d430>
+           └ <_pytest.config.PytestPluginManager object at 0x1061eb160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='main', plugin=<module '_pytest.main' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/main.py", line 367, in pytest_runtestloop
+    item.config.hook.pytest_runtest_protocol(item=item, nextitem=nextitem)
+    │    │                                        │              └ None
+    │    │                                        └ <Coroutine test_workflow_general_chat_fallback>
+    │    └ <member 'config' of 'Node' objects>
+    └ <Coroutine test_workflow_general_chat_fallback>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ True
+           │    │         │    │     │    │                  └ {'item': <Coroutine test_workflow_general_chat_fallback>, 'nextitem': None}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_runtest_protocol'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_runtest_protocol'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_runtest_protocol'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ True
+           │    │               │          │        └ {'item': <Coroutine test_workflow_general_chat_fallback>, 'nextitem': None}
+           │    │               │          └ [<HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/ou...
+           │    │               └ 'pytest_runtest_protocol'
+           │    └ <function _multicall at 0x10592d430>
+           └ <_pytest.config.PytestPluginManager object at 0x1061eb160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<Coroutine test_workflow_general_chat_fallback>, None]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/out...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 117, in pytest_runtest_protocol
+    runtestprotocol(item, nextitem=nextitem)
+    │               │              └ None
+    │               └ <Coroutine test_workflow_general_chat_fallback>
+    └ <function runtestprotocol at 0x105fa2b80>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 136, in runtestprotocol
+    reports.append(call_and_report(item, "call", log))
+    │       │      │               │             └ True
+    │       │      │               └ <Coroutine test_workflow_general_chat_fallback>
+    │       │      └ <function call_and_report at 0x105fa2f70>
+    │       └ <method 'append' of 'list' objects>
+    └ [<TestReport 'tests/test_workflows.py::test_workflow_general_chat_fallback' when='setup' outcome='passed'>]
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 245, in call_and_report
+    call = CallInfo.from_call(
+           │        └ <classmethod object at 0x105e021f0>
+           └ <class '_pytest.runner.CallInfo'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 344, in from_call
+    result: TResult | None = func()
+            │                └ <function call_and_report.<locals>.<lambda> at 0x107caa8b0>
+            └ +TResult
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 246, in <lambda>
+    lambda: runtest_hook(item=item, **kwds), when=when, reraise=reraise
+            │                 │       └ {}
+            │                 └ <Coroutine test_workflow_general_chat_fallback>
+            └ <HookCaller 'pytest_runtest_call'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ False
+           │    │         │    │     │    │                  └ {'item': <Coroutine test_workflow_general_chat_fallback>}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_runtest_call'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_runtest_call'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_runtest_call'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ False
+           │    │               │          │        └ {'item': <Coroutine test_workflow_general_chat_fallback>}
+           │    │               │          └ [<HookImpl plugin_name='threadexception', plugin=<module '_pytest.threadexception' from '/Users/daniel/.qoderwork/workspace/m...
+           │    │               └ 'pytest_runtest_call'
+           │    └ <function _multicall at 0x10592d430>
+           └ <_pytest.config.PytestPluginManager object at 0x1061eb160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<Coroutine test_workflow_general_chat_fallback>]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/out...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 178, in pytest_runtest_call
+    item.runtest()
+    │    └ <function PytestAsyncioFunction.runtest at 0x106774700>
+    └ <Coroutine test_workflow_general_chat_fallback>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pytest_asyncio/plugin.py", line 474, in runtest
+    super().runtest()
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/python.py", line 1671, in runtest
+    self.ihook.pytest_pyfunc_call(pyfuncitem=self)
+    │    │                                   └ <Coroutine test_workflow_general_chat_fallback>
+    │    └ <property object at 0x105da30e0>
+    └ <Coroutine test_workflow_general_chat_fallback>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ True
+           │    │         │    │     │    │                  └ {'pyfuncitem': <Coroutine test_workflow_general_chat_fallback>}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_pyfunc_call'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_pyfunc_call'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_pyfunc_call'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ True
+           │    │               │          │        └ {'pyfuncitem': <Coroutine test_workflow_general_chat_fallback>}
+           │    │               │          └ [<HookImpl plugin_name='python', plugin=<module '_pytest.python' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/ou...
+           │    │               └ 'pytest_pyfunc_call'
+           │    └ <function _multicall at 0x10592d430>
+           └ <_pytest.config.PytestPluginManager object at 0x1061eb160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<Coroutine test_workflow_general_chat_fallback>]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='python', plugin=<module '_pytest.python' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/out...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/python.py", line 157, in pytest_pyfunc_call
+    result = testfunction(**testargs)
+             │              └ {}
+             └ <function test_workflow_general_chat_fallback at 0x119267160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pytest_asyncio/plugin.py", line 721, in inner
+    runner.run(coro, context=context)
+    │      │   │             └ <Context object at 0x10e9098c0>
+    │      │   └ <coroutine object test_workflow_general_chat_fallback at 0x10e94b140>
+    │      └ <function Runner.run at 0x10676c8b0>
+    └ <backports.asyncio.runner.runner.Runner object at 0x1197424f0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/backports/asyncio/runner/runner.py", line 175, in run
+    return self._loop.run_until_complete(task)  # type: ignore[union-attr, no-any-return]
+           │    │     │                  └ <Task pending name='Task-12' coro=<test_workflow_general_chat_fallback() running at /Users/daniel/.qoderwork/workspace/mpqqr1...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x106680820>
+           │    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+           └ <backports.asyncio.runner.runner.Runner object at 0x1197424f0>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py", line 629, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x106680790>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py", line 596, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x106683310>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py", line 1890, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x106620f70>
+    └ <Handle Task.__wakeup(<Future finished result=None>)>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle Task.__wakeup(<Future finished result=None>)>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle Task.__wakeup(<Future finished result=None>)>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle Task.__wakeup(<Future finished result=None>)>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/tasks.py", line 339, in __wakeup
+    self.__step()
+    └ <Task pending name='Task-12' coro=<test_workflow_general_chat_fallback() running at /Users/daniel/.qoderwork/workspace/mpqqr1...
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/tasks.py", line 256, in __step
+    result = coro.send(None)
+             │    └ <method 'send' of 'coroutine' objects>
+             └ <coroutine object test_workflow_general_chat_fallback at 0x10e94b140>
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/tests/test_workflows.py", line 34, in test_workflow_general_chat_fallback
+    reply = await wf.run(user_key="test:wf2", user_input="Hello there")
+                  │  └ <function AssistantWorkflow.run at 0x10e8d29d0>
+                  └ <workflows.graph.AssistantWorkflow object at 0x119261df0>
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/workflows/graph.py", line 154, in run
+    result = await self._graph.ainvoke(state)
+                   │    │      │       └ {'user_key': 'test:wf2', 'user_input': 'Hello there', 'memory_hits': [], 'chosen_agents': [], 'agent_outputs': {}, 'final': ''}
+                   │    │      └ <function Pregel.ainvoke at 0x10a44b940>
+                   │    └ <langgraph.graph.state.CompiledStateGraph object at 0x119770670>
+                   └ <workflows.graph.AssistantWorkflow object at 0x119261df0>
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/pregel/main.py", line 3171, in ainvoke
+    async for chunk in self.astream(
+              │        │    └ <function Pregel.astream at 0x10a44b820>
+              │        └ <langgraph.graph.state.CompiledStateGraph object at 0x119770670>
+              └ ('values', {'user_key': 'test:wf2', 'user_input': 'Hello there', 'memory_hits': [], 'chosen_agents': ['general'], 'agent_outp...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/pregel/main.py", line 2993, in astream
+    async for _ in runner.atick(
+              │    │      └ <function PregelRunner.atick at 0x10a43aa60>
+              │    └ <langgraph.pregel._runner.PregelRunner object at 0x11ce85a60>
+              └ None
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/pregel/_runner.py", line 295, in atick
+    await arun_with_retry(
+          └ <function arun_with_retry at 0x10a43a0d0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/pregel/_retry.py", line 137, in arun_with_retry
+    return await task.proc.ainvoke(task.input, config)
+                 │    │    │       │    │      └ {'configurable': {'__pregel_runtime': Runtime(context=None, store=None, stream_writer=<function Pregel.astream.<locals>.strea...
+                 │    │    │       │    └ {'user_key': 'test:wf2', 'user_input': 'Hello there', 'memory_hits': [], 'chosen_agents': ['general'], 'agent_outputs': {}, '...
+                 │    │    │       └ PregelExecutableTask(name='aggregate', input={'user_key': 'test:wf2', 'user_input': 'Hello there', 'memory_hits': [], 'chosen...
+                 │    │    └ <function RunnableSeq.ainvoke at 0x10a315f70>
+                 │    └ <langgraph._internal._runnable.RunnableSeq object at 0x11ce9a1c0>
+                 └ PregelExecutableTask(name='aggregate', input={'user_key': 'test:wf2', 'user_input': 'Hello there', 'memory_hits': [], 'chosen...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/_internal/_runnable.py", line 710, in ainvoke
+    input = await step.ainvoke(input, config, **kwargs)
+                  │    │       │      │         └ {}
+                  │    │       │      └ {'configurable': {'__pregel_runtime': Runtime(context=None, store=None, stream_writer=<function Pregel.astream.<locals>.strea...
+                  │    │       └ {'user_key': 'test:wf2', 'user_input': 'Hello there', 'memory_hits': [], 'chosen_agents': ['general'], 'agent_outputs': {}, '...
+                  │    └ <function RunnableCallable.ainvoke at 0x10a315af0>
+                  └ aggregate(tags=None, recurse=True, explode_args=False, func_accepts={})
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/_internal/_runnable.py", line 474, in ainvoke
+    ret = await self.afunc(*args, **kwargs)
+                │    │      │       └ {}
+                │    │      └ ({'user_key': 'test:wf2', 'user_input': 'Hello there', 'memory_hits': [], 'chosen_agents': ['general'], 'agent_outputs': {}, ...
+                │    └ <function aggregate_node at 0x10e8b0b80>
+                └ aggregate(tags=None, recurse=True, explode_args=False, func_accepts={})
+
+> File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/workflows/graph.py", line 93, in aggregate_node
+    resp = await llm.ainvoke(msgs)
+                 │   │       └ [SystemMessage(content='You are a friendly customer support assistant for an e-commerce company. Help users with general inqu...
+                 │   └ <function BaseChatModel.ainvoke at 0x108c1c700>
+                 └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x11cea5280>, async_client=<openai.res...
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_core/language_models/chat_models.py", line 417, in ainvoke
+    llm_result = await self.agenerate_prompt(
+                       │    └ <function BaseChatModel.agenerate_prompt at 0x108c1cdc0>
+                       └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x11cea5280>, async_client=<openai.res...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_core/language_models/chat_models.py", line 1036, in agenerate_prompt
+    return await self.agenerate(
+                 │    └ <function BaseChatModel.agenerate at 0x108c1cca0>
+                 └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x11cea5280>, async_client=<openai.res...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_core/language_models/chat_models.py", line 994, in agenerate
+    raise exceptions[0]
+          └ [AuthenticationError("Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-test-fake. You can find your AP...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_core/language_models/chat_models.py", line 1164, in _agenerate_with_cache
+    result = await self._agenerate(
+                   │    └ <function BaseChatOpenAI._agenerate at 0x108caaca0>
+                   └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x11cea5280>, async_client=<openai.res...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py", line 1456, in _agenerate
+    raise e
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py", line 1449, in _agenerate
+    raw_response = await self.async_client.with_raw_response.create(
+                         │    │            │                 └ <function AsyncCompletions.create at 0x11ce64280>
+                         │    │            └ <openai.resources.chat.completions.completions.AsyncCompletionsWithRawResponse object at 0x11ce9a190>
+                         │    └ <openai.resources.chat.completions.completions.AsyncCompletions object at 0x11cea52e0>
+                         └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x11cea5280>, async_client=<openai.res...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/openai/_legacy_response.py", line 384, in wrapped
+    return cast(LegacyAPIResponse[R], await func(*args, **kwargs))
+           │    │                 │         │     │       └ {'model': 'gpt-4o-mini', 'stream': False, 'temperature': 0.7, 'messages': [{'content': 'You are a friendly customer support a...
+           │    │                 │         │     └ ()
+           │    │                 │         └ <bound method AsyncCompletions.create of <openai.resources.chat.completions.completions.AsyncCompletions object at 0x11cea52e0>>
+           │    │                 └ ~R
+           │    └ <class 'openai._legacy_response.LegacyAPIResponse'>
+           └ <function cast at 0x1058fb5e0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/openai/resources/chat/completions/completions.py", line 2739, in create
+    return await self._post(
+                 │    └ <bound method AsyncAPIClient.post of <openai.AsyncOpenAI object at 0x11cea5130>>
+                 └ <openai.resources.chat.completions.completions.AsyncCompletions object at 0x11cea52e0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/openai/_base_client.py", line 1931, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+                 │    │       │        │            │                  └ openai.AsyncStream[openai.types.chat.chat_completion_chunk.ChatCompletionChunk]
+                 │    │       │        │            └ False
+                 │    │       │        └ FinalRequestOptions(method='post', url='/chat/completions', params={}, headers={'X-Stainless-Raw-Response': 'true'}, max_retr...
+                 │    │       └ <class 'openai.types.chat.chat_completion.ChatCompletion'>
+                 │    └ <function AsyncAPIClient.request at 0x1085ea700>
+                 └ <openai.AsyncOpenAI object at 0x11cea5130>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/openai/_base_client.py", line 1716, in request
+    raise self._make_status_error_from_response(err.response) from None
+          │    └ <function BaseClient._make_status_error_from_response at 0x1085df5e0>
+          └ <openai.AsyncOpenAI object at 0x11cea5130>
+
+openai.AuthenticationError: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-test-fake. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-05-29 18:10:49.931 | INFO     | config.logger:setup_logger:29 - Logger initialized | level=INFO | file=logs/app.log
+2026-05-29 18:10:50.274 | WARNING  | memory.long_term:__init__:34 - sentence-transformers unavailable (ValueError), falling back to default embeddings
+2026-05-29 18:10:50.301 | INFO     | database.db:init_db:44 - SQLite DB initialised at sqlite+aiosqlite:///./data/hub.db
+2026-05-29 18:10:51.077 | INFO     | workflows.graph:router_node:33 - Router chose: ['general']
+2026-05-29 18:10:51.297 | ERROR    | workflows.graph:aggregate_node:96 - General-chat LLM call failed
+Traceback (most recent call last):
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/bin/pytest", line 8, in <module>
+    sys.exit(console_main())
+    │   │    └ <function console_main at 0x105fcf790>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/config/__init__.py", line 201, in console_main
+    code = main()
+           └ <function main at 0x105fcf700>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/config/__init__.py", line 175, in main
+    ret: ExitCode | int = config.hook.pytest_cmdline_main(config=config)
+         │                │      │    │                          └ <_pytest.config.Config object at 0x100d0d610>
+         │                │      │    └ <HookCaller 'pytest_cmdline_main'>
+         │                │      └ <_pytest.config.compat.PathAwareHookProxy object at 0x106548b80>
+         │                └ <_pytest.config.Config object at 0x100d0d610>
+         └ <enum 'ExitCode'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ True
+           │    │         │    │     │    │                  └ {'config': <_pytest.config.Config object at 0x100d0d610>}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_cmdline_main'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_cmdline_main'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_cmdline_main'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ True
+           │    │               │          │        └ {'config': <_pytest.config.Config object at 0x100d0d610>}
+           │    │               │          └ [<HookImpl plugin_name='main', plugin=<module '_pytest.main' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/output...
+           │    │               └ 'pytest_cmdline_main'
+           │    └ <function _multicall at 0x105ba9430>
+           └ <_pytest.config.PytestPluginManager object at 0x106453160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<_pytest.config.Config object at 0x100d0d610>]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='main', plugin=<module '_pytest.main' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/main.py", line 336, in pytest_cmdline_main
+    return wrap_session(config, _main)
+           │            │       └ <function _main at 0x10620d940>
+           │            └ <_pytest.config.Config object at 0x100d0d610>
+           └ <function wrap_session at 0x10620d820>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/main.py", line 289, in wrap_session
+    session.exitstatus = doit(config, session) or 0
+    │       │            │    │       └ <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>
+    │       │            │    └ <_pytest.config.Config object at 0x100d0d610>
+    │       │            └ <function _main at 0x10620d940>
+    │       └ <ExitCode.OK: 0>
+    └ <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/main.py", line 343, in _main
+    config.hook.pytest_runtestloop(session=session)
+    │      │    │                          └ <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>
+    │      │    └ <HookCaller 'pytest_runtestloop'>
+    │      └ <_pytest.config.compat.PathAwareHookProxy object at 0x106548b80>
+    └ <_pytest.config.Config object at 0x100d0d610>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ True
+           │    │         │    │     │    │                  └ {'session': <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_runtestloop'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_runtestloop'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_runtestloop'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ True
+           │    │               │          │        └ {'session': <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>}
+           │    │               │          └ [<HookImpl plugin_name='main', plugin=<module '_pytest.main' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/output...
+           │    │               └ 'pytest_runtestloop'
+           │    └ <function _multicall at 0x105ba9430>
+           └ <_pytest.config.PytestPluginManager object at 0x106453160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='main', plugin=<module '_pytest.main' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/main.py", line 367, in pytest_runtestloop
+    item.config.hook.pytest_runtest_protocol(item=item, nextitem=nextitem)
+    │    │                                        │              └ <Coroutine test_memory_reset>
+    │    │                                        └ <Coroutine test_chat_ok>
+    │    └ <member 'config' of 'Node' objects>
+    └ <Coroutine test_chat_ok>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ True
+           │    │         │    │     │    │                  └ {'item': <Coroutine test_chat_ok>, 'nextitem': <Coroutine test_memory_reset>}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_runtest_protocol'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_runtest_protocol'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_runtest_protocol'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ True
+           │    │               │          │        └ {'item': <Coroutine test_chat_ok>, 'nextitem': <Coroutine test_memory_reset>}
+           │    │               │          └ [<HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/ou...
+           │    │               └ 'pytest_runtest_protocol'
+           │    └ <function _multicall at 0x105ba9430>
+           └ <_pytest.config.PytestPluginManager object at 0x106453160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<Coroutine test_chat_ok>, <Coroutine test_memory_reset>]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/out...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 117, in pytest_runtest_protocol
+    runtestprotocol(item, nextitem=nextitem)
+    │               │              └ <Coroutine test_memory_reset>
+    │               └ <Coroutine test_chat_ok>
+    └ <function runtestprotocol at 0x10620ab80>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 136, in runtestprotocol
+    reports.append(call_and_report(item, "call", log))
+    │       │      │               │             └ True
+    │       │      │               └ <Coroutine test_chat_ok>
+    │       │      └ <function call_and_report at 0x10620af70>
+    │       └ <method 'append' of 'list' objects>
+    └ [<TestReport 'tests/test_api.py::test_chat_ok' when='setup' outcome='passed'>]
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 245, in call_and_report
+    call = CallInfo.from_call(
+           │        └ <classmethod object at 0x10606a1f0>
+           └ <class '_pytest.runner.CallInfo'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 344, in from_call
+    result: TResult | None = func()
+            │                └ <function call_and_report.<locals>.<lambda> at 0x10eb71550>
+            └ +TResult
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 246, in <lambda>
+    lambda: runtest_hook(item=item, **kwds), when=when, reraise=reraise
+            │                 │       └ {}
+            │                 └ <Coroutine test_chat_ok>
+            └ <HookCaller 'pytest_runtest_call'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ False
+           │    │         │    │     │    │                  └ {'item': <Coroutine test_chat_ok>}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_runtest_call'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_runtest_call'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_runtest_call'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ False
+           │    │               │          │        └ {'item': <Coroutine test_chat_ok>}
+           │    │               │          └ [<HookImpl plugin_name='threadexception', plugin=<module '_pytest.threadexception' from '/Users/daniel/.qoderwork/workspace/m...
+           │    │               └ 'pytest_runtest_call'
+           │    └ <function _multicall at 0x105ba9430>
+           └ <_pytest.config.PytestPluginManager object at 0x106453160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<Coroutine test_chat_ok>]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/out...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 178, in pytest_runtest_call
+    item.runtest()
+    │    └ <function PytestAsyncioFunction.runtest at 0x1069dc700>
+    └ <Coroutine test_chat_ok>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pytest_asyncio/plugin.py", line 474, in runtest
+    super().runtest()
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/python.py", line 1671, in runtest
+    self.ihook.pytest_pyfunc_call(pyfuncitem=self)
+    │    │                                   └ <Coroutine test_chat_ok>
+    │    └ <property object at 0x10600b040>
+    └ <Coroutine test_chat_ok>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ True
+           │    │         │    │     │    │                  └ {'pyfuncitem': <Coroutine test_chat_ok>}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_pyfunc_call'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_pyfunc_call'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_pyfunc_call'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ True
+           │    │               │          │        └ {'pyfuncitem': <Coroutine test_chat_ok>}
+           │    │               │          └ [<HookImpl plugin_name='python', plugin=<module '_pytest.python' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/ou...
+           │    │               └ 'pytest_pyfunc_call'
+           │    └ <function _multicall at 0x105ba9430>
+           └ <_pytest.config.PytestPluginManager object at 0x106453160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<Coroutine test_chat_ok>]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='python', plugin=<module '_pytest.python' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/out...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/python.py", line 157, in pytest_pyfunc_call
+    result = testfunction(**testargs)
+             │              └ {'app': <fastapi.applications.FastAPI object at 0x10ebdb3a0>}
+             └ <function test_chat_ok at 0x107f128b0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pytest_asyncio/plugin.py", line 721, in inner
+    runner.run(coro, context=context)
+    │      │   │             └ <Context object at 0x10eb72580>
+    │      │   └ <coroutine object test_chat_ok at 0x10eb3e6c0>
+    │      └ <function Runner.run at 0x1069d48b0>
+    └ <backports.asyncio.runner.runner.Runner object at 0x10ebb91f0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/backports/asyncio/runner/runner.py", line 175, in run
+    return self._loop.run_until_complete(task)  # type: ignore[union-attr, no-any-return]
+           │    │     │                  └ <Task pending name='Task-3' coro=<test_chat_ok() running at /Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/after...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x1068e8820>
+           │    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+           └ <backports.asyncio.runner.runner.Runner object at 0x10ebb91f0>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py", line 629, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x1068e8790>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py", line 596, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x1068eb310>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py", line 1890, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x106888f70>
+    └ <Handle Task.__wakeup(<Future finished result=None>)>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle Task.__wakeup(<Future finished result=None>)>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle Task.__wakeup(<Future finished result=None>)>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle Task.__wakeup(<Future finished result=None>)>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/tasks.py", line 339, in __wakeup
+    self.__step()
+    └ <Task pending name='Task-3' coro=<test_chat_ok() running at /Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/after...
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/tasks.py", line 256, in __step
+    result = coro.send(None)
+             │    └ <method 'send' of 'coroutine' objects>
+             └ <coroutine object test_chat_ok at 0x10eb3e6c0>
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/tests/test_api.py", line 38, in test_chat_ok
+    resp = await ac.post("/api/v1/chat", json={"user_key": "web:test", "message": "hello"})
+                 │  └ <function AsyncClient.post at 0x106c81c10>
+                 └ <httpx.AsyncClient object at 0x1097e5c10>
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/httpx/_client.py", line 1859, in post
+    return await self.request(
+                 │    └ <function AsyncClient.request at 0x106c81670>
+                 └ <httpx.AsyncClient object at 0x1097e5c10>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/httpx/_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+                 │    │    │             │                      └ <httpx._client.UseClientDefault object at 0x106a87730>
+                 │    │    │             └ <httpx._client.UseClientDefault object at 0x106a87730>
+                 │    │    └ <Request('POST', 'http://test/api/v1/chat')>
+                 │    └ <function AsyncClient.send at 0x106c81820>
+                 └ <httpx.AsyncClient object at 0x1097e5c10>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/httpx/_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+                     │    └ <function AsyncClient._send_handling_auth at 0x106c818b0>
+                     └ <httpx.AsyncClient object at 0x1097e5c10>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/httpx/_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+                     │    └ <function AsyncClient._send_handling_redirects at 0x106c81940>
+                     └ <httpx.AsyncClient object at 0x1097e5c10>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/httpx/_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+                     │    │                    └ <Request('POST', 'http://test/api/v1/chat')>
+                     │    └ <function AsyncClient._send_single_request at 0x106c819d0>
+                     └ <httpx.AsyncClient object at 0x1097e5c10>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/httpx/_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+                     │         │                    └ <Request('POST', 'http://test/api/v1/chat')>
+                     │         └ <function ASGITransport.handle_async_request at 0x106c6e040>
+                     └ <httpx.ASGITransport object at 0x10eba8400>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/httpx/_transports/asgi.py", line 170, in handle_async_request
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function ASGITransport.handle_async_request.<locals>.send at 0x10eb8fdc0>
+          │    │   │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10eb8fe50>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          │    └ <fastapi.applications.FastAPI object at 0x10ebdb3a0>
+          └ <httpx.ASGITransport object at 0x10eba8400>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/fastapi/applications.py", line 1138, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <function ASGITransport.handle_async_request.<locals>.send at 0x10eb8fdc0>
+                           │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10eb8fe50>
+                           └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/starlette/applications.py", line 113, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <function ASGITransport.handle_async_request.<locals>.send at 0x10eb8fdc0>
+          │    │                │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10eb8fe50>
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          │    └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x10ec55760>
+          └ <fastapi.applications.FastAPI object at 0x10ebdb3a0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+          │    │   │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x10eb711f0>
+          │    │   │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10eb8fe50>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x10ec55730>
+          └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x10ec55760>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+          │                            │    │    │     │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x10eb711f0>
+          │                            │    │    │     │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10eb8fe50>
+          │                            │    │    │     └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          │                            │    │    └ <starlette.requests.Request object at 0x10ec555b0>
+          │                            │    └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x10ec556d0>
+          │                            └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x10ec55730>
+          └ <function wrap_app_handling_exceptions at 0x109744d30>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x10eb71160>
+          │   │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10eb8fe50>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x10ec556d0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x10eb71160>
+          │    │   │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10eb8fe50>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          │    └ <fastapi.routing.APIRouter object at 0x10ebdba30>
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x10ec556d0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x10eb71160>
+          │    │                │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10eb8fe50>
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          │    └ <bound method Router.app of <fastapi.routing.APIRouter object at 0x10ebdba30>>
+          └ <fastapi.routing.APIRouter object at 0x10ebdba30>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+          │     │      │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x10eb71160>
+          │     │      │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10eb8fe50>
+          │     │      └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          │     └ <function Route.handle at 0x109762160>
+          └ APIRoute(path='/api/v1/chat', name='chat', methods=['POST'])
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x10eb71160>
+          │    │   │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10eb8fe50>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          │    └ <function request_response.<locals>.app at 0x10ebae0d0>
+          └ APIRoute(path='/api/v1/chat', name='chat', methods=['POST'])
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/fastapi/routing.py", line 121, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+          │                            │    │        │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x10eb71160>
+          │                            │    │        │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10eb8fe50>
+          │                            │    │        └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          │                            │    └ <starlette.requests.Request object at 0x10ec55910>
+          │                            └ <function request_response.<locals>.app.<locals>.app at 0x10eb713a0>
+          └ <function wrap_app_handling_exceptions at 0x109744d30>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x10eb710d0>
+          │   │      └ <function ASGITransport.handle_async_request.<locals>.receive at 0x10eb8fe50>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0'}, 'http_version': '1.1', 'method': 'POST', 'headers': [(b'host', b'test'), (b'acce...
+          └ <function request_response.<locals>.app.<locals>.app at 0x10eb713a0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/fastapi/routing.py", line 107, in app
+    response = await f(request)
+                     │ └ <starlette.requests.Request object at 0x10ec55910>
+                     └ <function get_request_handler.<locals>.app at 0x10ebae280>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/fastapi/routing.py", line 426, in app
+    raw_response = await run_endpoint_function(
+                         └ <function run_endpoint_function at 0x10976a3a0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/fastapi/routing.py", line 314, in run_endpoint_function
+    return await dependant.call(**values)
+                 │         │      └ {'req': ChatRequest(user_key='web:test', message='hello')}
+                 │         └ <function chat at 0x10eb8f040>
+                 └ Dependant(path_params=[], query_params=[], header_params=[], cookie_params=[], body_params=[ModelField(field_info=Body(Pydant...
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/api/routes.py", line 37, in chat
+    reply = await wf.run(user_key=req.user_key, user_input=req.message)
+                  │  │            │   │                    │   └ 'hello'
+                  │  │            │   │                    └ ChatRequest(user_key='web:test', message='hello')
+                  │  │            │   └ 'web:test'
+                  │  │            └ ChatRequest(user_key='web:test', message='hello')
+                  │  └ <function AssistantWorkflow.run at 0x10eaf09d0>
+                  └ <workflows.graph.AssistantWorkflow object at 0x10ec55d30>
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/workflows/graph.py", line 154, in run
+    result = await self._graph.ainvoke(state)
+                   │    │      │       └ {'user_key': 'web:test', 'user_input': 'hello', 'memory_hits': [], 'chosen_agents': [], 'agent_outputs': {}, 'final': ''}
+                   │    │      └ <function Pregel.ainvoke at 0x10a6b3940>
+                   │    └ <langgraph.graph.state.CompiledStateGraph object at 0x10ec5d160>
+                   └ <workflows.graph.AssistantWorkflow object at 0x10ec55d30>
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/pregel/main.py", line 3171, in ainvoke
+    async for chunk in self.astream(
+              │        │    └ <function Pregel.astream at 0x10a6b3820>
+              │        └ <langgraph.graph.state.CompiledStateGraph object at 0x10ec5d160>
+              └ ('values', {'user_key': 'web:test', 'user_input': 'hello', 'memory_hits': [], 'chosen_agents': ['general'], 'agent_outputs': ...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/pregel/main.py", line 2993, in astream
+    async for _ in runner.atick(
+              │    │      └ <function PregelRunner.atick at 0x10a6a1a60>
+              │    └ <langgraph.pregel._runner.PregelRunner object at 0x10ec6d8e0>
+              └ None
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/pregel/_runner.py", line 295, in atick
+    await arun_with_retry(
+          └ <function arun_with_retry at 0x10a6a10d0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/pregel/_retry.py", line 137, in arun_with_retry
+    return await task.proc.ainvoke(task.input, config)
+                 │    │    │       │    │      └ {'configurable': {'__pregel_runtime': Runtime(context=None, store=None, stream_writer=<function Pregel.astream.<locals>.strea...
+                 │    │    │       │    └ {'user_key': 'web:test', 'user_input': 'hello', 'memory_hits': [], 'chosen_agents': ['general'], 'agent_outputs': {}, 'final'...
+                 │    │    │       └ PregelExecutableTask(name='aggregate', input={'user_key': 'web:test', 'user_input': 'hello', 'memory_hits': [], 'chosen_agent...
+                 │    │    └ <function RunnableSeq.ainvoke at 0x10a581f70>
+                 │    └ <langgraph._internal._runnable.RunnableSeq object at 0x10ec6d130>
+                 └ PregelExecutableTask(name='aggregate', input={'user_key': 'web:test', 'user_input': 'hello', 'memory_hits': [], 'chosen_agent...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/_internal/_runnable.py", line 710, in ainvoke
+    input = await step.ainvoke(input, config, **kwargs)
+                  │    │       │      │         └ {}
+                  │    │       │      └ {'configurable': {'__pregel_runtime': Runtime(context=None, store=None, stream_writer=<function Pregel.astream.<locals>.strea...
+                  │    │       └ {'user_key': 'web:test', 'user_input': 'hello', 'memory_hits': [], 'chosen_agents': ['general'], 'agent_outputs': {}, 'final'...
+                  │    └ <function RunnableCallable.ainvoke at 0x10a581af0>
+                  └ aggregate(tags=None, recurse=True, explode_args=False, func_accepts={})
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/_internal/_runnable.py", line 474, in ainvoke
+    ret = await self.afunc(*args, **kwargs)
+                │    │      │       └ {}
+                │    │      └ ({'user_key': 'web:test', 'user_input': 'hello', 'memory_hits': [], 'chosen_agents': ['general'], 'agent_outputs': {}, 'final...
+                │    └ <function aggregate_node at 0x10eb18b80>
+                └ aggregate(tags=None, recurse=True, explode_args=False, func_accepts={})
+
+> File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/workflows/graph.py", line 93, in aggregate_node
+    resp = await llm.ainvoke(msgs)
+                 │   │       └ [SystemMessage(content='You are a friendly customer support assistant for an e-commerce company. Help users with general inqu...
+                 │   └ <function BaseChatModel.ainvoke at 0x108e83700>
+                 └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x1194e86a0>, async_client=<openai.res...
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_core/language_models/chat_models.py", line 417, in ainvoke
+    llm_result = await self.agenerate_prompt(
+                       │    └ <function BaseChatModel.agenerate_prompt at 0x108e83dc0>
+                       └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x1194e86a0>, async_client=<openai.res...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_core/language_models/chat_models.py", line 1036, in agenerate_prompt
+    return await self.agenerate(
+                 │    └ <function BaseChatModel.agenerate at 0x108e83ca0>
+                 └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x1194e86a0>, async_client=<openai.res...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_core/language_models/chat_models.py", line 994, in agenerate
+    raise exceptions[0]
+          └ [AuthenticationError("Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-test-fake. You can find your AP...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_core/language_models/chat_models.py", line 1164, in _agenerate_with_cache
+    result = await self._agenerate(
+                   │    └ <function BaseChatOpenAI._agenerate at 0x108f12ca0>
+                   └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x1194e86a0>, async_client=<openai.res...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py", line 1456, in _agenerate
+    raise e
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py", line 1449, in _agenerate
+    raw_response = await self.async_client.with_raw_response.create(
+                         │    │            │                 └ <function AsyncCompletions.create at 0x1194a6670>
+                         │    │            └ <openai.resources.chat.completions.completions.AsyncCompletionsWithRawResponse object at 0x1194b8df0>
+                         │    └ <openai.resources.chat.completions.completions.AsyncCompletions object at 0x119501100>
+                         └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x1194e86a0>, async_client=<openai.res...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/openai/_legacy_response.py", line 384, in wrapped
+    return cast(LegacyAPIResponse[R], await func(*args, **kwargs))
+           │    │                 │         │     │       └ {'model': 'gpt-4o-mini', 'stream': False, 'temperature': 0.7, 'messages': [{'content': 'You are a friendly customer support a...
+           │    │                 │         │     └ ()
+           │    │                 │         └ <bound method AsyncCompletions.create of <openai.resources.chat.completions.completions.AsyncCompletions object at 0x119501100>>
+           │    │                 └ ~R
+           │    └ <class 'openai._legacy_response.LegacyAPIResponse'>
+           └ <function cast at 0x105b775e0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/openai/resources/chat/completions/completions.py", line 2739, in create
+    return await self._post(
+                 │    └ <bound method AsyncAPIClient.post of <openai.AsyncOpenAI object at 0x1194e8760>>
+                 └ <openai.resources.chat.completions.completions.AsyncCompletions object at 0x119501100>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/openai/_base_client.py", line 1931, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+                 │    │       │        │            │                  └ openai.AsyncStream[openai.types.chat.chat_completion_chunk.ChatCompletionChunk]
+                 │    │       │        │            └ False
+                 │    │       │        └ FinalRequestOptions(method='post', url='/chat/completions', params={}, headers={'X-Stainless-Raw-Response': 'true'}, max_retr...
+                 │    │       └ <class 'openai.types.chat.chat_completion.ChatCompletion'>
+                 │    └ <function AsyncAPIClient.request at 0x108851700>
+                 └ <openai.AsyncOpenAI object at 0x1194e8760>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/openai/_base_client.py", line 1716, in request
+    raise self._make_status_error_from_response(err.response) from None
+          │    └ <function BaseClient._make_status_error_from_response at 0x1088475e0>
+          └ <openai.AsyncOpenAI object at 0x1194e8760>
+
+openai.AuthenticationError: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-test-fake. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-05-29 18:10:51.345 | INFO     | database.db:init_db:44 - SQLite DB initialised at sqlite+aiosqlite:///./data/hub.db
+2026-05-29 18:10:51.406 | INFO     | database.db:init_db:44 - SQLite DB initialised at sqlite+aiosqlite:///./data/hub.db
+2026-05-29 18:10:51.416 | INFO     | database.db:init_db:44 - SQLite DB initialised at sqlite+aiosqlite:///./data/hub.db
+2026-05-29 18:10:51.426 | INFO     | database.db:init_db:44 - SQLite DB initialised at sqlite+aiosqlite:///./data/hub.db
+2026-05-29 18:10:51.438 | INFO     | database.db:init_db:44 - SQLite DB initialised at sqlite+aiosqlite:///./data/hub.db
+2026-05-29 18:10:51.502 | INFO     | database.db:init_db:44 - SQLite DB initialised at sqlite+aiosqlite:///./data/hub.db
+2026-05-29 18:10:52.518 | INFO     | workflows.graph:router_node:33 - Router chose: ['ticket']
+2026-05-29 18:10:52.838 | WARNING  | workflows.graph:_run_agent:56 - Agent ticket failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-test-fake. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
+2026-05-29 18:10:52.852 | INFO     | database.db:init_db:44 - SQLite DB initialised at sqlite+aiosqlite:///./data/hub.db
+2026-05-29 18:10:53.841 | INFO     | workflows.graph:router_node:33 - Router chose: ['general']
+2026-05-29 18:10:54.067 | ERROR    | workflows.graph:aggregate_node:96 - General-chat LLM call failed
+Traceback (most recent call last):
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/bin/pytest", line 8, in <module>
+    sys.exit(console_main())
+    │   │    └ <function console_main at 0x105fcf790>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/config/__init__.py", line 201, in console_main
+    code = main()
+           └ <function main at 0x105fcf700>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/config/__init__.py", line 175, in main
+    ret: ExitCode | int = config.hook.pytest_cmdline_main(config=config)
+         │                │      │    │                          └ <_pytest.config.Config object at 0x100d0d610>
+         │                │      │    └ <HookCaller 'pytest_cmdline_main'>
+         │                │      └ <_pytest.config.compat.PathAwareHookProxy object at 0x106548b80>
+         │                └ <_pytest.config.Config object at 0x100d0d610>
+         └ <enum 'ExitCode'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ True
+           │    │         │    │     │    │                  └ {'config': <_pytest.config.Config object at 0x100d0d610>}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_cmdline_main'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_cmdline_main'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_cmdline_main'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ True
+           │    │               │          │        └ {'config': <_pytest.config.Config object at 0x100d0d610>}
+           │    │               │          └ [<HookImpl plugin_name='main', plugin=<module '_pytest.main' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/output...
+           │    │               └ 'pytest_cmdline_main'
+           │    └ <function _multicall at 0x105ba9430>
+           └ <_pytest.config.PytestPluginManager object at 0x106453160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<_pytest.config.Config object at 0x100d0d610>]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='main', plugin=<module '_pytest.main' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/main.py", line 336, in pytest_cmdline_main
+    return wrap_session(config, _main)
+           │            │       └ <function _main at 0x10620d940>
+           │            └ <_pytest.config.Config object at 0x100d0d610>
+           └ <function wrap_session at 0x10620d820>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/main.py", line 289, in wrap_session
+    session.exitstatus = doit(config, session) or 0
+    │       │            │    │       └ <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>
+    │       │            │    └ <_pytest.config.Config object at 0x100d0d610>
+    │       │            └ <function _main at 0x10620d940>
+    │       └ <ExitCode.OK: 0>
+    └ <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/main.py", line 343, in _main
+    config.hook.pytest_runtestloop(session=session)
+    │      │    │                          └ <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>
+    │      │    └ <HookCaller 'pytest_runtestloop'>
+    │      └ <_pytest.config.compat.PathAwareHookProxy object at 0x106548b80>
+    └ <_pytest.config.Config object at 0x100d0d610>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ True
+           │    │         │    │     │    │                  └ {'session': <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_runtestloop'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_runtestloop'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_runtestloop'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ True
+           │    │               │          │        └ {'session': <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>}
+           │    │               │          └ [<HookImpl plugin_name='main', plugin=<module '_pytest.main' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/output...
+           │    │               └ 'pytest_runtestloop'
+           │    └ <function _multicall at 0x105ba9430>
+           └ <_pytest.config.PytestPluginManager object at 0x106453160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=18>]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='main', plugin=<module '_pytest.main' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/main.py", line 367, in pytest_runtestloop
+    item.config.hook.pytest_runtest_protocol(item=item, nextitem=nextitem)
+    │    │                                        │              └ None
+    │    │                                        └ <Coroutine test_workflow_general_chat_fallback>
+    │    └ <member 'config' of 'Node' objects>
+    └ <Coroutine test_workflow_general_chat_fallback>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ True
+           │    │         │    │     │    │                  └ {'item': <Coroutine test_workflow_general_chat_fallback>, 'nextitem': None}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_runtest_protocol'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_runtest_protocol'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_runtest_protocol'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ True
+           │    │               │          │        └ {'item': <Coroutine test_workflow_general_chat_fallback>, 'nextitem': None}
+           │    │               │          └ [<HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/ou...
+           │    │               └ 'pytest_runtest_protocol'
+           │    └ <function _multicall at 0x105ba9430>
+           └ <_pytest.config.PytestPluginManager object at 0x106453160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<Coroutine test_workflow_general_chat_fallback>, None]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/out...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 117, in pytest_runtest_protocol
+    runtestprotocol(item, nextitem=nextitem)
+    │               │              └ None
+    │               └ <Coroutine test_workflow_general_chat_fallback>
+    └ <function runtestprotocol at 0x10620ab80>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 136, in runtestprotocol
+    reports.append(call_and_report(item, "call", log))
+    │       │      │               │             └ True
+    │       │      │               └ <Coroutine test_workflow_general_chat_fallback>
+    │       │      └ <function call_and_report at 0x10620af70>
+    │       └ <method 'append' of 'list' objects>
+    └ [<TestReport 'tests/test_workflows.py::test_workflow_general_chat_fallback' when='setup' outcome='passed'>]
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 245, in call_and_report
+    call = CallInfo.from_call(
+           │        └ <classmethod object at 0x10606a1f0>
+           └ <class '_pytest.runner.CallInfo'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 344, in from_call
+    result: TResult | None = func()
+            │                └ <function call_and_report.<locals>.<lambda> at 0x107f128b0>
+            └ +TResult
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 246, in <lambda>
+    lambda: runtest_hook(item=item, **kwds), when=when, reraise=reraise
+            │                 │       └ {}
+            │                 └ <Coroutine test_workflow_general_chat_fallback>
+            └ <HookCaller 'pytest_runtest_call'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ False
+           │    │         │    │     │    │                  └ {'item': <Coroutine test_workflow_general_chat_fallback>}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_runtest_call'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_runtest_call'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_runtest_call'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ False
+           │    │               │          │        └ {'item': <Coroutine test_workflow_general_chat_fallback>}
+           │    │               │          └ [<HookImpl plugin_name='threadexception', plugin=<module '_pytest.threadexception' from '/Users/daniel/.qoderwork/workspace/m...
+           │    │               └ 'pytest_runtest_call'
+           │    └ <function _multicall at 0x105ba9430>
+           └ <_pytest.config.PytestPluginManager object at 0x106453160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<Coroutine test_workflow_general_chat_fallback>]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='runner', plugin=<module '_pytest.runner' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/out...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/runner.py", line 178, in pytest_runtest_call
+    item.runtest()
+    │    └ <function PytestAsyncioFunction.runtest at 0x1069dc700>
+    └ <Coroutine test_workflow_general_chat_fallback>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pytest_asyncio/plugin.py", line 474, in runtest
+    super().runtest()
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/python.py", line 1671, in runtest
+    self.ihook.pytest_pyfunc_call(pyfuncitem=self)
+    │    │                                   └ <Coroutine test_workflow_general_chat_fallback>
+    │    └ <property object at 0x10600b040>
+    └ <Coroutine test_workflow_general_chat_fallback>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_hooks.py", line 512, in __call__
+    return self._hookexec(self.name, self._hookimpls.copy(), kwargs, firstresult)
+           │    │         │    │     │    │                  │       └ True
+           │    │         │    │     │    │                  └ {'pyfuncitem': <Coroutine test_workflow_general_chat_fallback>}
+           │    │         │    │     │    └ <member '_hookimpls' of 'HookCaller' objects>
+           │    │         │    │     └ <HookCaller 'pytest_pyfunc_call'>
+           │    │         │    └ <member 'name' of 'HookCaller' objects>
+           │    │         └ <HookCaller 'pytest_pyfunc_call'>
+           │    └ <member '_hookexec' of 'HookCaller' objects>
+           └ <HookCaller 'pytest_pyfunc_call'>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_manager.py", line 120, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           │    │               │          │        │       └ True
+           │    │               │          │        └ {'pyfuncitem': <Coroutine test_workflow_general_chat_fallback>}
+           │    │               │          └ [<HookImpl plugin_name='python', plugin=<module '_pytest.python' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/ou...
+           │    │               └ 'pytest_pyfunc_call'
+           │    └ <function _multicall at 0x105ba9430>
+           └ <_pytest.config.PytestPluginManager object at 0x106453160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pluggy/_callers.py", line 121, in _multicall
+    res = hook_impl.function(*args)
+          │         │         └ [<Coroutine test_workflow_general_chat_fallback>]
+          │         └ <member 'function' of 'HookImpl' objects>
+          └ <HookImpl plugin_name='python', plugin=<module '_pytest.python' from '/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/out...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/_pytest/python.py", line 157, in pytest_pyfunc_call
+    result = testfunction(**testargs)
+             │              └ {}
+             └ <function test_workflow_general_chat_fallback at 0x1194a6160>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/pytest_asyncio/plugin.py", line 721, in inner
+    runner.run(coro, context=context)
+    │      │   │             └ <Context object at 0x10eb72580>
+    │      │   └ <coroutine object test_workflow_general_chat_fallback at 0x10ebb0540>
+    │      └ <function Runner.run at 0x1069d48b0>
+    └ <backports.asyncio.runner.runner.Runner object at 0x11cacdca0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/backports/asyncio/runner/runner.py", line 175, in run
+    return self._loop.run_until_complete(task)  # type: ignore[union-attr, no-any-return]
+           │    │     │                  └ <Task pending name='Task-12' coro=<test_workflow_general_chat_fallback() running at /Users/daniel/.qoderwork/workspace/mpqqr1...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x1068e8820>
+           │    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+           └ <backports.asyncio.runner.runner.Runner object at 0x11cacdca0>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py", line 629, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x1068e8790>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py", line 596, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x1068eb310>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py", line 1890, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x106888f70>
+    └ <Handle Task.__wakeup(<Future finished result=None>)>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle Task.__wakeup(<Future finished result=None>)>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle Task.__wakeup(<Future finished result=None>)>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle Task.__wakeup(<Future finished result=None>)>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/tasks.py", line 339, in __wakeup
+    self.__step()
+    └ <Task pending name='Task-12' coro=<test_workflow_general_chat_fallback() running at /Users/daniel/.qoderwork/workspace/mpqqr1...
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/tasks.py", line 256, in __step
+    result = coro.send(None)
+             │    └ <method 'send' of 'coroutine' objects>
+             └ <coroutine object test_workflow_general_chat_fallback at 0x10ebb0540>
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/tests/test_workflows.py", line 34, in test_workflow_general_chat_fallback
+    reply = await wf.run(user_key="test:wf2", user_input="Hello there")
+                  │  └ <function AssistantWorkflow.run at 0x10eaf09d0>
+                  └ <workflows.graph.AssistantWorkflow object at 0x11cac88e0>
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/workflows/graph.py", line 154, in run
+    result = await self._graph.ainvoke(state)
+                   │    │      │       └ {'user_key': 'test:wf2', 'user_input': 'Hello there', 'memory_hits': [], 'chosen_agents': [], 'agent_outputs': {}, 'final': ''}
+                   │    │      └ <function Pregel.ainvoke at 0x10a6b3940>
+                   │    └ <langgraph.graph.state.CompiledStateGraph object at 0x11cafc400>
+                   └ <workflows.graph.AssistantWorkflow object at 0x11cac88e0>
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/pregel/main.py", line 3171, in ainvoke
+    async for chunk in self.astream(
+              │        │    └ <function Pregel.astream at 0x10a6b3820>
+              │        └ <langgraph.graph.state.CompiledStateGraph object at 0x11cafc400>
+              └ ('values', {'user_key': 'test:wf2', 'user_input': 'Hello there', 'memory_hits': [], 'chosen_agents': ['general'], 'agent_outp...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/pregel/main.py", line 2993, in astream
+    async for _ in runner.atick(
+              │    │      └ <function PregelRunner.atick at 0x10a6a1a60>
+              │    └ <langgraph.pregel._runner.PregelRunner object at 0x11d0e2a60>
+              └ None
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/pregel/_runner.py", line 295, in atick
+    await arun_with_retry(
+          └ <function arun_with_retry at 0x10a6a10d0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/pregel/_retry.py", line 137, in arun_with_retry
+    return await task.proc.ainvoke(task.input, config)
+                 │    │    │       │    │      └ {'configurable': {'__pregel_runtime': Runtime(context=None, store=None, stream_writer=<function Pregel.astream.<locals>.strea...
+                 │    │    │       │    └ {'user_key': 'test:wf2', 'user_input': 'Hello there', 'memory_hits': [], 'chosen_agents': ['general'], 'agent_outputs': {}, '...
+                 │    │    │       └ PregelExecutableTask(name='aggregate', input={'user_key': 'test:wf2', 'user_input': 'Hello there', 'memory_hits': [], 'chosen...
+                 │    │    └ <function RunnableSeq.ainvoke at 0x10a581f70>
+                 │    └ <langgraph._internal._runnable.RunnableSeq object at 0x11d0f86a0>
+                 └ PregelExecutableTask(name='aggregate', input={'user_key': 'test:wf2', 'user_input': 'Hello there', 'memory_hits': [], 'chosen...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/_internal/_runnable.py", line 710, in ainvoke
+    input = await step.ainvoke(input, config, **kwargs)
+                  │    │       │      │         └ {}
+                  │    │       │      └ {'configurable': {'__pregel_runtime': Runtime(context=None, store=None, stream_writer=<function Pregel.astream.<locals>.strea...
+                  │    │       └ {'user_key': 'test:wf2', 'user_input': 'Hello there', 'memory_hits': [], 'chosen_agents': ['general'], 'agent_outputs': {}, '...
+                  │    └ <function RunnableCallable.ainvoke at 0x10a581af0>
+                  └ aggregate(tags=None, recurse=True, explode_args=False, func_accepts={})
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langgraph/_internal/_runnable.py", line 474, in ainvoke
+    ret = await self.afunc(*args, **kwargs)
+                │    │      │       └ {}
+                │    │      └ ({'user_key': 'test:wf2', 'user_input': 'Hello there', 'memory_hits': [], 'chosen_agents': ['general'], 'agent_outputs': {}, ...
+                │    └ <function aggregate_node at 0x10eb18b80>
+                └ aggregate(tags=None, recurse=True, explode_args=False, func_accepts={})
+
+> File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/workflows/graph.py", line 93, in aggregate_node
+    resp = await llm.ainvoke(msgs)
+                 │   │       └ [SystemMessage(content='You are a friendly customer support assistant for an e-commerce company. Help users with general inqu...
+                 │   └ <function BaseChatModel.ainvoke at 0x108e83700>
+                 └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x11d105280>, async_client=<openai.res...
+
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_core/language_models/chat_models.py", line 417, in ainvoke
+    llm_result = await self.agenerate_prompt(
+                       │    └ <function BaseChatModel.agenerate_prompt at 0x108e83dc0>
+                       └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x11d105280>, async_client=<openai.res...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_core/language_models/chat_models.py", line 1036, in agenerate_prompt
+    return await self.agenerate(
+                 │    └ <function BaseChatModel.agenerate at 0x108e83ca0>
+                 └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x11d105280>, async_client=<openai.res...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_core/language_models/chat_models.py", line 994, in agenerate
+    raise exceptions[0]
+          └ [AuthenticationError("Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-test-fake. You can find your AP...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_core/language_models/chat_models.py", line 1164, in _agenerate_with_cache
+    result = await self._agenerate(
+                   │    └ <function BaseChatOpenAI._agenerate at 0x108f12ca0>
+                   └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x11d105280>, async_client=<openai.res...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py", line 1456, in _agenerate
+    raise e
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/langchain_openai/chat_models/base.py", line 1449, in _agenerate
+    raw_response = await self.async_client.with_raw_response.create(
+                         │    │            │                 └ <function AsyncCompletions.create at 0x11d102310>
+                         │    │            └ <openai.resources.chat.completions.completions.AsyncCompletionsWithRawResponse object at 0x11d0f8070>
+                         │    └ <openai.resources.chat.completions.completions.AsyncCompletions object at 0x11d1052e0>
+                         └ ChatOpenAI(client=<openai.resources.chat.completions.completions.Completions object at 0x11d105280>, async_client=<openai.res...
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/openai/_legacy_response.py", line 384, in wrapped
+    return cast(LegacyAPIResponse[R], await func(*args, **kwargs))
+           │    │                 │         │     │       └ {'model': 'gpt-4o-mini', 'stream': False, 'temperature': 0.7, 'messages': [{'content': 'You are a friendly customer support a...
+           │    │                 │         │     └ ()
+           │    │                 │         └ <bound method AsyncCompletions.create of <openai.resources.chat.completions.completions.AsyncCompletions object at 0x11d1052e0>>
+           │    │                 └ ~R
+           │    └ <class 'openai._legacy_response.LegacyAPIResponse'>
+           └ <function cast at 0x105b775e0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/openai/resources/chat/completions/completions.py", line 2739, in create
+    return await self._post(
+                 │    └ <bound method AsyncAPIClient.post of <openai.AsyncOpenAI object at 0x11d105130>>
+                 └ <openai.resources.chat.completions.completions.AsyncCompletions object at 0x11d1052e0>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/openai/_base_client.py", line 1931, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+                 │    │       │        │            │                  └ openai.AsyncStream[openai.types.chat.chat_completion_chunk.ChatCompletionChunk]
+                 │    │       │        │            └ False
+                 │    │       │        └ FinalRequestOptions(method='post', url='/chat/completions', params={}, headers={'X-Stainless-Raw-Response': 'true'}, max_retr...
+                 │    │       └ <class 'openai.types.chat.chat_completion.ChatCompletion'>
+                 │    └ <function AsyncAPIClient.request at 0x108851700>
+                 └ <openai.AsyncOpenAI object at 0x11d105130>
+  File "/Users/daniel/.qoderwork/workspace/mpqqr13nienyo726/outputs/aftersales-agent-hub/.venv/lib/python3.9/site-packages/openai/_base_client.py", line 1716, in request
+    raise self._make_status_error_from_response(err.response) from None
+          │    └ <function BaseClient._make_status_error_from_response at 0x1088475e0>
+          └ <openai.AsyncOpenAI object at 0x11d105130>
+
+openai.AuthenticationError: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-test-fake. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}, 'status': 401}
